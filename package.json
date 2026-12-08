@@ -104,7 +104,7 @@
     "ts-node": "^10.9.1",
     "tsc-watch": "^6.0.4",
     "typescript": "^5.9.3",
-    "typescript-eslint": "^8.54.0",
+    "typescript-eslint": "^8.74.0",
     "url-loader": "^4.1.1"
   },
   "overrides": {
