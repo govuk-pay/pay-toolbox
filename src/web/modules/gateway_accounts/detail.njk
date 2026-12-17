@@ -113,7 +113,7 @@
     <li><a class="govuk-link govuk-link--no-visited-state" href="/gateway_accounts/{{ gatewayAccountId }}/payment_links">View account payment links</a></li>
     <li><a class="govuk-link govuk-link--no-visited-state" href="/agreements?account={{ gatewayAccountId }}">View account agreements</a></li>
     <li><a class="govuk-link govuk-link--no-visited-state" href="/webhooks?account={{ gatewayAccountId }}">View account webhooks</a></li>
-    {% if account.payment_provider === 'stripe' %}
+    {% if account.payment_provider === 'stripe' or account.payment_provider === 'adyen' %}
     <li><a class="govuk-link govuk-link--no-visited-state" href="/payouts?account={{ gatewayAccountId }}">View account payouts</a></li>
     {% endif %}
     <li><a class="govuk-link govuk-link--no-visited-state" href="/transactions/csv?account={{ gatewayAccountId }}">Download transaction CSV reports</a></li>
